@@ -1,6 +1,6 @@
 # Basic Data Analysis Projects
 
-This repository contains two beginner-friendly data analysis projects built using Python, SQL, SQLite, CSV handling, and MS Excel.
+This repository contains two data analysis projects built using Python, SQL, SQLite, CSV handling, and MS Excel.
 
 ## Projects Included
 
